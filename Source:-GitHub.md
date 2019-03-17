@@ -12,5 +12,5 @@ The GitHub configuration looks like this:
 }
 ```
 
-The `token` is created at https://github.com/settings/tokens, with access only to Notifications.
+The `token` is created at https://github.com/settings/tokens, with access only to `notifications`.
 
