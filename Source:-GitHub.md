@@ -5,7 +5,7 @@ The GitHub configuration looks like this:
   "sources": [
     {
       "name": "Personal GH",
-      "canonical": "trello",
+      "canonical": "github",
       "token": "token"
     }
   ]
