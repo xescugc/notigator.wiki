@@ -5,7 +5,7 @@ The Trello configuration looks like this:
   "sources": [
     {
       "name": "Personal GH",
-      "canonical": "github",
+      "canonical": "trello",
       "token": "token",
       "api_key": "api_key"
     }
