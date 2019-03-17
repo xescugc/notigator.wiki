@@ -4,7 +4,7 @@ The Trello configuration looks like this:
 {
   "sources": [
     {
-      "name": "Personal GH",
+      "name": "Personal TR",
       "canonical": "trello",
       "token": "token",
       "api_key": "api_key"
