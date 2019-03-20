@@ -1,4 +1,4 @@
-The config file looks like:
+The config file looks like ( could be in JSON, TOML, YAML, HCL, and Java properties config files):
 
 ```json
 {
