@@ -1,3 +1,5 @@
+On Trello we have to be aware that we only get notified if mentioned or added to a card/board (IIRC) to receive notifications of a hole Board you have to "Watch" the Board
+
 The Trello configuration looks like this:
 
 ```json
